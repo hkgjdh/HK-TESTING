@@ -3,9 +3,9 @@
     {
       "name": "DUNE_CHEATS",
       "displayName": "DUNE LOADER",
-      "apiUrl": "https://api.xvipserver.site/dunecheat/connect",
-      "pinnedKey": "",
-      "espStyle": 5,
+      "apiUrl": "https://vipserver.authapi.xyz/server",
+      "pinnedKey": "sha256//fzTWh/rDlZyYcPN/NLTgedNlg7huemC0WRnWixSzVa4=",
+      "espStyle": 3,
       "counterStyle": 1,
       "textColor": [255, 255, 0, 255],
       "expireColor": [0, 255, 255, 255],
