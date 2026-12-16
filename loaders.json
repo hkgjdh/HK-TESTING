@@ -2,7 +2,7 @@
   "loaders": [
     {
       "name": "DUNE_CHEATS",
-      "displayName": "DUNE LOADER",
+      "displayName": "DUNE MOD",
       "apiUrl": "https://vipserver.authapi.xyz/server",
       "pinnedKey": "sha256//fzTWh/rDlZyYcPN/NLTgedNlg7huemC0WRnWixSzVa4=",
       "espStyle": 3,
