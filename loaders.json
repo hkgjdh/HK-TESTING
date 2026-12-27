@@ -5,7 +5,7 @@
       "displayName": "DUNE MOD",
       "apiUrl": "https://vipserver.authapi.xyz/server",
       "pinnedKey": "sha256//fzTWh/rDlZyYcPN/NLTgedNlg7huemC0WRnWixSzVa4=",
-      "espStyle": 2,
+      "espStyle": 1,
       "counterStyle": 1,
       "textColor": [255, 255, 0, 255],
       "expireColor": [0, 255, 255, 255],
